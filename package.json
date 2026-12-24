@@ -1,0 +1,19 @@
+{
+  "name": "kt03",
+  "version": "1.0.0",
+  "description": "REST API блог-платформы",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "postinstall": "prisma generate",
+    "prestart": "node src/config && prisma migrate deploy",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.0",
+    "dotenv": "16.6.1",
+    "express": "5.3.0",
+    "joi": "18.3.2",
+    "prisma": "6.19.0"
+  }
+}
